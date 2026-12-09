@@ -1,5 +1,9 @@
 # Shrinker V by akiooo · C#
 
+**Studio 08 для Windows x64** · [Скачать EXE](https://github.com/akiooooo/Shrinker-V/releases/download/studio-08/Shrinker-V-Studio-08.exe) · [Исходники и сборка](studio08/build.ps1). Профиль MAX отдельно сжимает окружение, NPC и поддерживаемые звуковые банки. В проверенном Gray 105 архивов занимают 40,84 ГБ. Архивы проверены офлайн. Проверка входа в интерьер Majestic остаётся открытой.
+
+## Предыдущая версия 0.4
+
 Приложение для уменьшения текстур GTA V в архивах RPF. Интерфейс, CLI, C# API и обработчики игровых форматов собраны в одном EXE. Для запуска требуется Windows x64 с .NET Framework 4.8.
 
 **[Скачать сборку для Windows x64](https://github.com/akiooooo/Shrinker-V/releases/latest)** · [Версия с ядром на Rust](https://github.com/akiooooo/Shrinker-V-Rust)
@@ -32,3 +36,4 @@ nuget install Microsoft.Net.Compilers.Toolset -Version 4.14.0 -ExcludeVersion -O
 Добавьте ссылку на собранный EXE и вызовите `ShrinkerV.Core.Shrinker.Run`. [Пример пакетной обработки](examples/CompressFolder.cs).
 
 Обработчики форматов компилируются из исходников в `src/Formats`. Внешние CodeWalker и SharpDX DLL при запуске не нужны. Авторские уведомления и условия использования исходных компонентов находятся в [licenses](licenses). Права на встроенные игровые материалы принадлежат их правообладателям.
+
